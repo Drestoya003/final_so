@@ -29,7 +29,7 @@ class Item(BaseModel): # BaseModel es una clase que nos va permitir validar el e
 #b) Método POST que guarda los datos en un CSV
 @app.post("/items/")
 def create_item(item: Item):
-    key = f"items/{"ame"}.csv"
+    key = f"items/ame.csv"
     
     # Create CSV content
     csv_content = f"nombre,edad,altura\n{item.nombre},{item.edad},{item.altura}"
